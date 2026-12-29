@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Saketh Saridena: AI engineer and data scientist in Redmond, WA, building governed multi-agent systems on Azure Databricks with LangGraph, MLflow and Unity Catalog">
+<img src="assets/banner.svg" width="100%" alt="Saketh Saridena: AI engineer and data scientist in Redmond, WA, building governed multi-agent systems on Azure, Databricks and AWS with LangGraph, MLflow and Unity Catalog">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-sakethsaridena.com-2f81f7?style=flat-square&labelColor=0b1b33)](https://sakethsaridena.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-saketh--saridena-2f81f7?style=flat-square&labelColor=0b1b33&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saketh-saridena/)
@@ -8,7 +8,7 @@
 
 </div>
 
-I'm an AI engineer and data scientist in Redmond, WA. I take LLM agents from prototype to governed production: multi-agent systems on Azure Databricks with LangGraph, MLflow and Unity Catalog, built alongside the business teams who use them. I hold an M.S. in Data Science from CU Boulder.
+I'm an AI engineer and data scientist in Redmond, WA. I take LLM agents from prototype to governed production: multi-agent systems on Azure, Databricks and AWS with LangGraph, MLflow and Unity Catalog, built alongside the business teams who use them. I hold an M.S. in Data Science from CU Boulder.
 
 ## How I build agents
 
