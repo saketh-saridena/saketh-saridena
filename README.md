@@ -8,11 +8,11 @@
 
 </div>
 
-I'm an AI engineer and data scientist in Redmond, WA. I take LLM agents from prototype to governed production: multi-agent systems on Azure, Databricks and AWS with LangGraph, MLflow and Unity Catalog, built alongside the business teams who use them. I hold an M.S. in Data Science from CU Boulder.
+I'm an AI engineer and data scientist in Redmond, WA. I take AI agents from prototype to governed production on Azure, Databricks and AWS, choosing the orchestration framework or deterministic workflow that fits each use case, with MLflow and Unity Catalog for evaluation and governance. I hold an M.S. in Data Science from CU Boulder.
 
 ## How I build agents
 
-- **Orchestration:** a supervisor over domain specialists in LangGraph. The planner and executor run on different model tiers to control cost, routing is deterministic wherever no model is needed, and a human reviews before anything is written back.
+- **Orchestration:** Framework-agnostic design (LangGraph, LangChain, or lightweight Python tool-calling depending on the problem): supervisor and specialist routing, tiered planner and executor models, deterministic paths when no model is needed, and human review before any write-back.
 - **Governance:** agents reach data through Unity Catalog, so business users ask in plain language and only see what they're allowed to see.
 - **Production:** deployed on Databricks Apps and Model Serving, with FastAPI back ends, React or Dash front ends, and MLflow tracing on every run.
 
