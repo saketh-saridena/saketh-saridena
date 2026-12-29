@@ -18,6 +18,10 @@ I'm an AI Engineer and Data Scientist in the Greater Seattle Area. I take AI age
 
 ## Featured work
 
+
+
+- **[agent-guard](https://github.com/saketh-saridena/agent-guard):** Zero-dependency PreToolUse and git pre-push security guardrails for Claude Code, Google Antigravity, Grok Build (Cursor), OpenAI Codex CLI, and git. Quote-aware POSIX shell parser, destructive-ops and credential-exfiltration blockers, secret scanning, and full-history git audit (Python 3.9+ stdlib, 193 tests, MIT).
+
 <table>
 <tr>
 <td width="50%" valign="top">
